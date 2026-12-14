@@ -884,7 +884,7 @@ footer{
   body{cursor:auto!important}
   .hero{flex-direction:column;padding-top:6rem;gap:3rem;align-items:stretch}
   .hero-text{width:100%;max-width:100%}
-  .hero-visual{order:-1;align-self:center}
+  .hero-visual{order:0;align-self:center}
   .hero-visual,.phone-pin{width:100%;max-width:320px;margin:0 auto}
   .marquee{width:100%;max-width:100%;overflow:hidden}
   .carousel-frame{transform:none}
@@ -935,7 +935,7 @@ h1 em{color:var(--bd)}
   .hero-visual{flex-basis:auto;margin-right:4rem}
   h1{margin-bottom:1rem}
 }
-@media(max-width:480px){.hero-actions .btn{width:100%;justify-content:center}}
+@media(max-width:480px){.hero-visual,.phone-pin,.carousel-frame{max-width:100%}.hero-actions .btn{width:100%;justify-content:center}}
 </style>
 </head>
 <body>
@@ -975,7 +975,7 @@ h1 em{color:var(--bd)}
       <p class="hero-sub fade-up">КОТТ хранит фотографии работ, историю выставок и продаж. Оформляйте сертификаты, договоры и акты прямо на телефоне. Работает без интернета.</p>
       <div class="hero-actions fade-up">
         <a href="https://www.rustore.ru/catalog/app/ru.kott.app" class="btn btn-dark" data-magnetic>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.39.07 2.36.73 3.18.73.83 0 2.38-.9 4.01-.77 1.68.16 2.95.81 3.77 2.08-3.47 2.04-2.9 6.49.5 7.77-.7 1.36-1.61 2.7-3.46 3.07zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
           Скачать в RuStore
         </a>
         <a href="#endorser" class="btn btn-outline" data-magnetic>Получить бесплатно →</a>
@@ -1312,7 +1312,7 @@ h1 em{color:var(--bd)}
   <p class="dl-sub fade-up">Бесплатно. Без регистрации. Все данные у вас.</p>
   <div class="dl-btns fade-up">
     <a href="https://www.rustore.ru/catalog/app/ru.kott.app" class="dl-btn" data-magnetic>
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.7 9.05 7.4c1.39.07 2.36.73 3.18.73.83 0 2.38-.9 4.01-.77 1.68.16 2.95.81 3.77 2.08-3.47 2.04-2.9 6.49.5 7.77-.7 1.36-1.61 2.7-3.46 3.07zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
       Скачать в RuStore
     </a>
     <a href="https://github.com/DDmsngr/KOTT/releases/latest/download/app-release.apk" class="dl-btn alt" data-magnetic>
