@@ -1,0 +1,10 @@
+@font-face{font-family:Onest;src:url('fonts/onest-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2116}
+@font-face{font-family:Onest;src:url('fonts/onest-cyrillic-400-normal.woff2') format('woff2');font-weight:400;font-display:swap;unicode-range:U+0400-052F,U+20BD}
+@font-face{font-family:Onest;src:url('fonts/onest-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2116}
+@font-face{font-family:Onest;src:url('fonts/onest-cyrillic-500-normal.woff2') format('woff2');font-weight:500;font-display:swap;unicode-range:U+0400-052F,U+20BD}
+@font-face{font-family:Onest;src:url('fonts/onest-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2116}
+@font-face{font-family:Onest;src:url('fonts/onest-cyrillic-600-normal.woff2') format('woff2');font-weight:600;font-display:swap;unicode-range:U+0400-052F,U+20BD}
+@font-face{font-family:Onest;src:url('fonts/onest-latin-700-normal.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2116}
+@font-face{font-family:Onest;src:url('fonts/onest-cyrillic-700-normal.woff2') format('woff2');font-weight:700;font-display:swap;unicode-range:U+0400-052F,U+20BD}
+@font-face{font-family:Onest;src:url('fonts/onest-latin-800-normal.woff2') format('woff2');font-weight:800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2116}
+@font-face{font-family:Onest;src:url('fonts/onest-cyrillic-800-normal.woff2') format('woff2');font-weight:800;font-display:swap;unicode-range:U+0400-052F,U+20BD}
